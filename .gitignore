@@ -1,0 +1,44 @@
+# Ignore all files by default
+*
+
+# But allow book-related files
+!*.pdf
+!*.epub
+!*.mobi
+!*.azw
+!*.azw3
+!*.djvu
+!*.fb2
+!*.lit
+!*.pdb
+!*.rtf
+!*.txt
+!*.md
+!.gitignore
+
+# Allow directories
+!*/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Ignore temporary files
+*.tmp
+*.temp
+*~
+.#*
+
+# Ignore IDE/editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Ignore logs
+*.log
+
+# Ignore cache files
+*.cache
